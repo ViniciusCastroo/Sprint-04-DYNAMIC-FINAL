@@ -93,7 +93,7 @@ Política: [10, 0, 12, 8, 0, 6, 9, 0, 11, 0]
 
 Ambas as versões produzem os mesmos resultados.
 
-
+```
  **Integrantes**
 - Guilherme Barbiero RM555185
 - Marco Antonio RM556818
